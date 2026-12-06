@@ -1,12 +1,9 @@
 class Solution:
     def resultingString(self, s: str) -> str:
-        stack = []
-
-        for c in s:
-            if stack and abs(ord(stack[-1]) - ord(c)) in (1, 25):
-                stack.pop()
+        st = []
+        for ch in s:
+            if st and (abs(ord(st[-1]) - ord(ch)) == 1 or abs(ord(st[-1]) - ord(ch)) == 25):
+                st.pop()
             else:
-                stack.append(c)
-
-        return ''.join(stack)
-        
+                st.append(ch)
+        return ''.join(st)
