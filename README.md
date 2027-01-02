@@ -6,7 +6,6 @@ Welcome to **The DSA Lab**, my personal coding repository dedicated to strengthe
 
 This repository documents my continuous learning journey through LeetCode, with solutions primarily implemented in **Python**. It reflects my approach to logical thinking, algorithmic problem-solving, and writing clean, understandable code.
 
----
 ## 🔗 Coding Profile
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/anubha4?theme=dark&ext=heatmap)](https://leetcode.com/u/anubha4/)
