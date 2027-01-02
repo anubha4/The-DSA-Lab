@@ -12,6 +12,11 @@ This repository documents my continuous learning journey through LeetCode, with 
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-View_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/anubha4/)
 
+
+## 🔗 Coding Profile
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/anubha4?theme=dark&ext=heatmap)](https://leetcode.com/u/anubha4/)
+
 ## 🎯 Objectives
 
 - Strengthen Data Structures and Algorithms fundamentals.
