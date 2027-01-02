@@ -8,6 +8,10 @@ This repository documents my continuous learning journey through LeetCode, with 
 
 ---
 
+## 🔗 Coding Profile
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-View_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/anubha4/)
+
 ## 🎯 Objectives
 
 - Strengthen Data Structures and Algorithms fundamentals.
@@ -21,7 +25,7 @@ This repository documents my continuous learning journey through LeetCode, with 
 | Technology | Purpose |
 |---|---|
 | Python 3 | Problem-solving language |
-| LeetCode | Coding practice platform |
+| [LeetCode](https://leetcode.com/u/anubha4/) | Coding practice platform |
 | Git & GitHub | Version control and solution tracking |
 
 ## 📚 Topics Covered
